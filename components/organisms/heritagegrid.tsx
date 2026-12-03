@@ -1,4 +1,9 @@
 
+const imageBasePath =
+  process.env.NODE_ENV === "production"
+    ? "/pangasinan-heritage-showcase"
+    : "";
+
 const heritageSites = [
   {
     number: "01",
@@ -6,7 +11,7 @@ const heritageSites = [
     location: "Alaminos, Pangasinan",
     description:
       "Discover breathtaking islands, clear waters, and unforgettable coastal adventures.",
-    image: "/images/hundred-islands.jpg",
+    image: `${imageBasePath}/images/hundred-islands.jpg`,
   },
   {
     number: "02",
@@ -14,7 +19,7 @@ const heritageSites = [
     location: "Bolinao, Pangasinan",
     description:
       "Explore a historic landmark surrounded by stunning ocean views and coastal scenery.",
-    image: "/images/bolinao-lighthouse.jpg",
+    image: `${imageBasePath}/images/bolinao-lighthouse.jpg`,
   },
   {
     number: "03",
@@ -22,7 +27,7 @@ const heritageSites = [
     location: "Balungao, Pangasinan",
     description:
       "Enjoy a peaceful escape and discover the natural beauty of Balungao.",
-    image: "/images/balungao-hot-spring.jpg",
+    image: `${imageBasePath}/images/balungao-hot-spring.jpg`,
   },
 ];
 
