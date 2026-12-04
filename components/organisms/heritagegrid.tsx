@@ -1,8 +1,5 @@
 
-const imageBasePath =
-  process.env.GITHUB_ACTIONS === "true"
-    ? "/pangasinan-heritage-showcase"
-    : "";
+const imageBasePath = "/pangasinan-heritage-showcase";
 
 const heritageSites = [
   {

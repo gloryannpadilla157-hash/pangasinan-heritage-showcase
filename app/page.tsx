@@ -8,7 +8,7 @@ const destinations = [
     id: 1,
     name: "Hundred Islands",
     location: "Alaminos City, Pangasinan",
-    image: "/images/hundred-islands.jpg",
+    image: "/pangasinan-heritage-showcase/images/hundred-islands.jpg",
     shortDescription:
       "Discover the beautiful islands and coastal scenery of Alaminos.",
     description:
@@ -18,7 +18,7 @@ const destinations = [
     id: 2,
     name: "Bolinao Lighthouse",
     location: "Bolinao, Pangasinan",
-    image: "/images/bolinao-lighthouse.jpg",
+   image: "/pangasinan-heritage-showcase/images/bolinao-lighthouse.jpg",
     shortDescription:
       "Discover a historic lighthouse overlooking the coast of Bolinao.",
     description:
@@ -28,7 +28,7 @@ const destinations = [
     id: 3,
     name: "Balungao Hot Spring",
     location: "Balungao, Pangasinan",
-    image: "/images/balungao-hot-spring.jpg",
+    image: "/pangasinan-heritage-showcase/images/balungao-hot-spring.jpg",
     shortDescription:
       "Experience a relaxing destination surrounded by nature.",
     description:
