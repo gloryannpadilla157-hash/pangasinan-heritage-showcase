@@ -1,15 +1,17 @@
-# Activity 2: The Pangasinan Heritage Digital Showcase (Deployment)
+The Pangasinan Heritage Digital Showcase
 
-## Project Screenshots
+Project Information
+Project Title: The Pangasinan Heritage Digital Showcase
+Student Name: Glory Ann Padilla
+Selected Frameworks:Next.js
 
-### GitHub Repository
-![GitHub Repository](images/github-repository.png)
+GitHub Repository
+[https://github.com/gloryannpadilla157-hash/pangasinan-heritage-showcase]
 
-### Live Website
-![Deployed Website](images/deployed-website.png)
+ Live Website:
+[https://gloryannpadilla157-hash.github.io/pangasinan-heritage-showcase/]
 
-## Description
+Project Description
 
-This activity focused on deploying the Pangasinan Heritage Digital Showcase web application to make it accessible online. Through deployment, users can access and explore the application using a web browser without needing to run it locally on a development computer.
-
-**Live Website:** https://gloryannpadilla157-hash.github.io/pangasinan-heritage-showcase/
+The Pangastnan Heritage Digital Showcase is a static web application that presents selected heritage sites and natural attractions in Pangasinan. The website features information about Hundred Islands, Bolinao Lighthouse, and Balungao Hot Spring.
+The project was developed using Next js and deployed as a static website through Githtub Pages
