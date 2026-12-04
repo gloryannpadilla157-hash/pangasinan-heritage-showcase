@@ -1,6 +1,6 @@
 
 const imageBasePath =
-  process.env.NODE_ENV === "production"
+  process.env.GITHUB_ACTIONS === "true"
     ? "/pangasinan-heritage-showcase"
     : "";
 
